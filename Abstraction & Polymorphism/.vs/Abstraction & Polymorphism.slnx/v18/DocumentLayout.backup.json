@@ -3,8 +3,20 @@
   "WorkspaceRootPath": "D:\\Onedrive cache\\Toghrul\\OneDrive\\Desktop\\Abstraction\u0026Polymorphism\\Abstraction \u0026 Polymorphism\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{D1D2F658-3CCD-43BD-9934-A68D4F92D537}|Abstraction \u0026 Polymorphism\\Abstraction \u0026 Polymorphism.csproj|d:\\onedrive cache\\toghrul\\onedrive\\desktop\\abstraction\u0026polymorphism\\abstraction \u0026 polymorphism\\abstraction \u0026 polymorphism\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D1D2F658-3CCD-43BD-9934-A68D4F92D537}|Abstraction \u0026 Polymorphism\\Abstraction \u0026 Polymorphism.csproj|solutionrelative:abstraction \u0026 polymorphism\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{178ADC61-15FC-7F33-09D4-2A6828DF2691}|Abstraction \u0026 Polymorphism\\Abstraction \u0026 Polymorphism.csproj|d:\\onedrive cache\\toghrul\\onedrive\\desktop\\abstraction\u0026polymorphism\\abstraction \u0026 polymorphism\\abstraction \u0026 polymorphism\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{178ADC61-15FC-7F33-09D4-2A6828DF2691}|Abstraction \u0026 Polymorphism\\Abstraction \u0026 Polymorphism.csproj|solutionrelative:abstraction \u0026 polymorphism\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{178ADC61-15FC-7F33-09D4-2A6828DF2691}|Abstraction \u0026 Polymorphism\\Abstraction \u0026 Polymorphism.csproj|d:\\onedrive cache\\toghrul\\onedrive\\desktop\\abstraction\u0026polymorphism\\abstraction \u0026 polymorphism\\abstraction \u0026 polymorphism\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{178ADC61-15FC-7F33-09D4-2A6828DF2691}|Abstraction \u0026 Polymorphism\\Abstraction \u0026 Polymorphism.csproj|solutionrelative:abstraction \u0026 polymorphism\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{178ADC61-15FC-7F33-09D4-2A6828DF2691}|Abstraction \u0026 Polymorphism\\Abstraction \u0026 Polymorphism.csproj|d:\\onedrive cache\\toghrul\\onedrive\\desktop\\abstraction\u0026polymorphism\\abstraction \u0026 polymorphism\\abstraction \u0026 polymorphism\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{178ADC61-15FC-7F33-09D4-2A6828DF2691}|Abstraction \u0026 Polymorphism\\Abstraction \u0026 Polymorphism.csproj|solutionrelative:abstraction \u0026 polymorphism\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{178ADC61-15FC-7F33-09D4-2A6828DF2691}|Abstraction \u0026 Polymorphism\\Abstraction \u0026 Polymorphism.csproj|d:\\onedrive cache\\toghrul\\onedrive\\desktop\\abstraction\u0026polymorphism\\abstraction \u0026 polymorphism\\abstraction \u0026 polymorphism\\models\\interface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{178ADC61-15FC-7F33-09D4-2A6828DF2691}|Abstraction \u0026 Polymorphism\\Abstraction \u0026 Polymorphism.csproj|solutionrelative:abstraction \u0026 polymorphism\\models\\interface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,17 +26,55 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Interface.cs",
+              "DocumentMoniker": "D:\\Onedrive cache\\Toghrul\\OneDrive\\Desktop\\Abstraction\u0026Polymorphism\\Abstraction \u0026 Polymorphism\\Abstraction \u0026 Polymorphism\\Models\\Interface.cs",
+              "RelativeDocumentMoniker": "Abstraction \u0026 Polymorphism\\Models\\Interface.cs",
+              "ToolTip": "D:\\Onedrive cache\\Toghrul\\OneDrive\\Desktop\\Abstraction\u0026Polymorphism\\Abstraction \u0026 Polymorphism\\Abstraction \u0026 Polymorphism\\Models\\Interface.cs",
+              "RelativeToolTip": "Abstraction \u0026 Polymorphism\\Models\\Interface.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T11:17:11.875Z"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\Onedrive cache\\Toghrul\\OneDrive\\Desktop\\Abstraction\u0026Polymorphism\\Abstraction \u0026 Polymorphism\\Abstraction \u0026 Polymorphism\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Abstraction \u0026 Polymorphism\\Models\\User.cs",
+              "ToolTip": "D:\\Onedrive cache\\Toghrul\\OneDrive\\Desktop\\Abstraction\u0026Polymorphism\\Abstraction \u0026 Polymorphism\\Abstraction \u0026 Polymorphism\\Models\\User.cs*",
+              "RelativeToolTip": "Abstraction \u0026 Polymorphism\\Models\\User.cs*",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwB4AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T10:45:13.398Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\Onedrive cache\\Toghrul\\OneDrive\\Desktop\\Abstraction\u0026Polymorphism\\Abstraction \u0026 Polymorphism\\Abstraction \u0026 Polymorphism\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "Abstraction \u0026 Polymorphism\\Models\\Student.cs",
+              "ToolTip": "D:\\Onedrive cache\\Toghrul\\OneDrive\\Desktop\\Abstraction\u0026Polymorphism\\Abstraction \u0026 Polymorphism\\Abstraction \u0026 Polymorphism\\Models\\Student.cs",
+              "RelativeToolTip": "Abstraction \u0026 Polymorphism\\Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T10:45:03.913Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\Onedrive cache\\Toghrul\\OneDrive\\Desktop\\Abstraction\u0026Polymorphism\\Abstraction \u0026 Polymorphism\\Abstraction \u0026 Polymorphism\\Program.cs",
               "RelativeDocumentMoniker": "Abstraction \u0026 Polymorphism\\Program.cs",
               "ToolTip": "D:\\Onedrive cache\\Toghrul\\OneDrive\\Desktop\\Abstraction\u0026Polymorphism\\Abstraction \u0026 Polymorphism\\Abstraction \u0026 Polymorphism\\Program.cs",
               "RelativeToolTip": "Abstraction \u0026 Polymorphism\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-04T10:40:02.938Z",
               "EditorCaption": ""

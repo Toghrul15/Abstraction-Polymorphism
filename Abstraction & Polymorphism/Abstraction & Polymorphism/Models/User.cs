@@ -8,7 +8,7 @@ namespace Abstraction___Polymorphism.Models
 {
     public class User : IAccount
     {
-        private int _id = 1;
+        private static int _id = 1;
         public int Id { get; private set; }
         public string Fullname { get; set; }
         public string Email {  get; private set; }
@@ -21,7 +21,7 @@ namespace Abstraction___Polymorphism.Models
             }
             set
             {
-                if (PasswordChecker(value) != true)
+                if (PasswordChecker(value) != false)
                 {
                     Console.WriteLine("Password does not fit our requirements");
                 }

@@ -1,0 +1,15 @@
+D:\Onedrive cache\Toghrul\OneDrive\Desktop\Abstraction&Polymorphism\Abstraction & Polymorphism\Abstraction & Polymorphism\bin\Debug\net10.0\Abstraction & Polymorphism.exe
+D:\Onedrive cache\Toghrul\OneDrive\Desktop\Abstraction&Polymorphism\Abstraction & Polymorphism\Abstraction & Polymorphism\bin\Debug\net10.0\Abstraction & Polymorphism.deps.json
+D:\Onedrive cache\Toghrul\OneDrive\Desktop\Abstraction&Polymorphism\Abstraction & Polymorphism\Abstraction & Polymorphism\bin\Debug\net10.0\Abstraction & Polymorphism.runtimeconfig.json
+D:\Onedrive cache\Toghrul\OneDrive\Desktop\Abstraction&Polymorphism\Abstraction & Polymorphism\Abstraction & Polymorphism\bin\Debug\net10.0\Abstraction & Polymorphism.dll
+D:\Onedrive cache\Toghrul\OneDrive\Desktop\Abstraction&Polymorphism\Abstraction & Polymorphism\Abstraction & Polymorphism\bin\Debug\net10.0\Abstraction & Polymorphism.pdb
+D:\Onedrive cache\Toghrul\OneDrive\Desktop\Abstraction&Polymorphism\Abstraction & Polymorphism\Abstraction & Polymorphism\obj\Debug\net10.0\Abstraction & Polymorphism.GeneratedMSBuildEditorConfig.editorconfig
+D:\Onedrive cache\Toghrul\OneDrive\Desktop\Abstraction&Polymorphism\Abstraction & Polymorphism\Abstraction & Polymorphism\obj\Debug\net10.0\Abstraction & Polymorphism.AssemblyInfoInputs.cache
+D:\Onedrive cache\Toghrul\OneDrive\Desktop\Abstraction&Polymorphism\Abstraction & Polymorphism\Abstraction & Polymorphism\obj\Debug\net10.0\Abstraction & Polymorphism.AssemblyInfo.cs
+D:\Onedrive cache\Toghrul\OneDrive\Desktop\Abstraction&Polymorphism\Abstraction & Polymorphism\Abstraction & Polymorphism\obj\Debug\net10.0\Abstraction & Polymorphism.csproj.CoreCompileInputs.cache
+D:\Onedrive cache\Toghrul\OneDrive\Desktop\Abstraction&Polymorphism\Abstraction & Polymorphism\Abstraction & Polymorphism\obj\Debug\net10.0\Abstraction & Polymorphism.sourcelink.json
+D:\Onedrive cache\Toghrul\OneDrive\Desktop\Abstraction&Polymorphism\Abstraction & Polymorphism\Abstraction & Polymorphism\obj\Debug\net10.0\Abstraction & Polymorphism.dll
+D:\Onedrive cache\Toghrul\OneDrive\Desktop\Abstraction&Polymorphism\Abstraction & Polymorphism\Abstraction & Polymorphism\obj\Debug\net10.0\refint\Abstraction & Polymorphism.dll
+D:\Onedrive cache\Toghrul\OneDrive\Desktop\Abstraction&Polymorphism\Abstraction & Polymorphism\Abstraction & Polymorphism\obj\Debug\net10.0\Abstraction & Polymorphism.pdb
+D:\Onedrive cache\Toghrul\OneDrive\Desktop\Abstraction&Polymorphism\Abstraction & Polymorphism\Abstraction & Polymorphism\obj\Debug\net10.0\Abstraction & Polymorphism.genruntimeconfig.cache
+D:\Onedrive cache\Toghrul\OneDrive\Desktop\Abstraction&Polymorphism\Abstraction & Polymorphism\Abstraction & Polymorphism\obj\Debug\net10.0\ref\Abstraction & Polymorphism.dll
